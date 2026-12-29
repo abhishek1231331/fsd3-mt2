@@ -2,6 +2,12 @@
 
 A full-stack MERN (MongoDB, Express, React, Node.js) web application for reporting, browsing, searching, and managing lost and found items on campus.
 
+## Live Deployment
+
+- **Frontend (Render Static Site)**: https://fsd3-mt2-frontend-2qjq.onrender.com
+- **Backend API (Render Web Service)**: https://fsd3-mt2-8hyc.onrender.com
+- **GitHub Repository**: https://github.com/abhishek1231331/fsd3-mt2
+
 ## Features
 
 - **Dashboard**: Live summary of `totalReports`, `lostItems`, `foundItems`, `openReports`, and `returnedItems`, plus Lost vs. Found split and return rate indicators.
